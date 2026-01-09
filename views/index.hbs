@@ -1,0 +1,14 @@
+<h1>Todo List</h1>
+<a href="/add">Tambah Todo</a>
+
+<ul>
+  {{#each todos}}
+    <li>
+      <strong>{{title}}</strong> - {{description}}
+      <form method="POST" action="/todos/{{id}}/delete" style="display:inline;">
+        <button type="submit">Delete</button>
+      </form>
+      <a href="/edit/{{id}}">Edit</a>
+    </li>
+  {{/each}}
+</ul>

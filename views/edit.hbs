@@ -1,0 +1,11 @@
+<h1>Edit Todo</h1>
+
+<form method="POST" action="/todos/update/{{todo.id}}">
+  <input type="text" name="title" value="{{todo.title}}" required>
+  <br>
+  <textarea name="description">{{todo.description}}</textarea>
+  <br>
+  <button type="submit">Update</button>
+</form>
+<br>
+<a href="/">Kembali ke List</a>
